@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">판이 만나는 세 가지 방법</title><desc id="d">벌어지는 곳, 부딪쳐 가라앉는 곳, 옆으로 스치는 곳</desc>
+<rect width="900" height="420" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">판이 만나는 세 가지 방법(개념도)</text>
+<clipPath id="g0"><rect x="34" y="66" width="264" height="210" rx="12"/></clipPath><g clip-path="url(#g0)"><rect x="34.0" y="66.0" width="264.0" height="210.0" rx="0" fill="#e7f1f8" stroke="none" stroke-width="2"/>
+<rect x="34.0" y="150.0" width="264.0" height="130.0" rx="0" fill="#f0b489" stroke="none" stroke-width="2"/>
+<rect x="34.0" y="134.0" width="127.0" height="44.0" rx="0" fill="#8a6d3b" stroke="none" stroke-width="2"/>
+<rect x="171.0" y="134.0" width="127.0" height="44.0" rx="0" fill="#8a6d3b" stroke="none" stroke-width="2"/>
+<path d="M140.0 280 L161.0 178 L161.0 128 L171.0 128 L171.0 178 L192.0 280 Z" fill="#e8542f" stroke="none" stroke-width="2"/>
+<line x1="126.0" y1="156.0" x2="72.3" y2="156.0" stroke="#ffffff" stroke-width="5"/>
+<path d="M58.0 156.0 L75.6 147.2 L75.6 164.8 Z" fill="#ffffff" stroke="none" stroke-width="2"/>
+<line x1="206.0" y1="156.0" x2="259.7" y2="156.0" stroke="#ffffff" stroke-width="5"/>
+<path d="M274.0 156.0 L256.4 164.8 L256.4 147.2 Z" fill="#ffffff" stroke="none" stroke-width="2"/>
+</g><text x="166.0" y="308.0" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">벌어진다</text>
+<text x="166.0" y="333.0" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">새 바닥이 생긴다</text>
+<text x="166.0" y="356.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">대서양, 아이슬란드</text>
+<clipPath id="g1"><rect x="318" y="66" width="264" height="210" rx="12"/></clipPath><g clip-path="url(#g1)"><rect x="318.0" y="66.0" width="264.0" height="210.0" rx="0" fill="#e7f1f8" stroke="none" stroke-width="2"/>
+<rect x="318.0" y="150.0" width="264.0" height="130.0" rx="0" fill="#f0b489" stroke="none" stroke-width="2"/>
+<path d="M318 148 L440.0 148 L536 276 L478 292 L414.0 186 L318 186 Z" fill="#5b6b78" stroke="none" stroke-width="2"/>
+<path d="M444.0 146 L466.0 128 L582 118 L582 194 L488.0 194 Z" fill="#8a6d3b" stroke="none" stroke-width="2"/>
+<path d="M502.0 122 L522.0 88 L542.0 120 Z" fill="#8a6d3b" stroke="none" stroke-width="2"/>
+<circle cx="522.0" cy="86.0" r="5.0" fill="#e8542f" stroke="none" stroke-width="2"/>
+<line x1="336.0" y1="167.0" x2="389.7" y2="167.0" stroke="#ffffff" stroke-width="5"/>
+<path d="M404.0 167.0 L386.4 175.8 L386.4 158.2 Z" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="362.0" y="136.0" font-size="14" fill="#22313f" text-anchor="middle" font-weight="400">바다 판</text>
+<text x="548.0" y="150.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="400">육지 판</text>
+</g><text x="450.0" y="308.0" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">부딪친다</text>
+<text x="450.0" y="333.0" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">무거운 판이 가라앉는다</text>
+<text x="450.0" y="356.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">일본 앞바다, 히말라야</text>
+<clipPath id="g2"><rect x="602" y="66" width="264" height="210" rx="12"/></clipPath><g clip-path="url(#g2)"><rect x="602.0" y="66.0" width="264.0" height="210.0" rx="0" fill="#cdb98c" stroke="none" stroke-width="2"/>
+<rect x="734.0" y="66.0" width="132.0" height="210.0" rx="0" fill="#bba673" stroke="none" stroke-width="2"/>
+<rect x="602.0" y="150.0" width="132.0" height="22.0" rx="0" fill="#5b6b78" stroke="none" stroke-width="2"/>
+<rect x="734.0" y="196.0" width="132.0" height="22.0" rx="0" fill="#5b6b78" stroke="none" stroke-width="2"/>
+<line x1="734.0" y1="66.0" x2="734.0" y2="276.0" stroke="#c0392b" stroke-width="4"/>
+<line x1="664.0" y1="250.0" x2="664.0" y2="204.3" stroke="#22313f" stroke-width="5"/>
+<path d="M664.0 190.0 L672.8 207.6 L655.2 207.6 Z" fill="#22313f" stroke="none" stroke-width="2"/>
+<line x1="804.0" y1="98.0" x2="804.0" y2="143.7" stroke="#22313f" stroke-width="5"/>
+<path d="M804.0 158.0 L795.2 140.4 L812.8 140.4 Z" fill="#22313f" stroke="none" stroke-width="2"/>
+<text x="664.0" y="142.0" font-size="14" fill="#22313f" text-anchor="middle" font-weight="400">도로</text>
+<text x="804.0" y="236.0" font-size="14" fill="#22313f" text-anchor="middle" font-weight="400">어긋난 도로</text>
+<text x="668.0" y="92.0" font-size="14" fill="#22313f" text-anchor="middle" font-weight="400">위에서 본 모습</text>
+</g><text x="734.0" y="308.0" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">스친다</text>
+<text x="734.0" y="333.0" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">옆으로 비벼 간다</text>
+<text x="734.0" y="356.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">샌앤드레이어스 단층</text>
+<text x="450.0" y="398.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">생기는 만큼 가라앉아 없어진다. 지구는 커지지 않는다</text>
+</svg>

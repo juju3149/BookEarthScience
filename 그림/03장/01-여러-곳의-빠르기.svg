@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">한 해에 움직이는 거리</title><desc id="d">대서양 2.5cm, 한반도 3.1cm, 하와이와 일본 6cm, 오스트레일리아 7cm, 동태평양 15cm 이상</desc>
+<rect width="900" height="480" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">한 해에 움직이는 거리</text>
+<text x="270.0" y="98.0" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">대서양 양쪽</text>
+<text x="270.0" y="119.0" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">서로에게 대고</text>
+<rect x="286.0" y="84.0" width="80.0" height="34.0" rx="4" fill="#1f6fb2" stroke="none" stroke-width="2"/>
+<text x="376.0" y="108.0" font-size="18" fill="#1f6fb2" text-anchor="start" font-weight="700">2.5cm</text>
+<text x="270.0" y="166.0" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">한반도</text>
+<text x="270.0" y="187.0" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">지구 겉 전체의 평균에 대고</text>
+<rect x="286.0" y="152.0" width="99.2" height="34.0" rx="4" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="395.2" y="176.0" font-size="18" fill="#c0392b" text-anchor="start" font-weight="700">3.1cm</text>
+<text x="270.0" y="234.0" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">하와이와 일본</text>
+<text x="270.0" y="255.0" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">서로에게 대고</text>
+<rect x="286.0" y="220.0" width="192.0" height="34.0" rx="4" fill="#1f6fb2" stroke="none" stroke-width="2"/>
+<text x="488.0" y="244.0" font-size="18" fill="#1f6fb2" text-anchor="start" font-weight="700">6cm</text>
+<text x="270.0" y="302.0" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">오스트레일리아</text>
+<text x="270.0" y="323.0" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">고정한 지구 좌표에 대고</text>
+<rect x="286.0" y="288.0" width="224.0" height="34.0" rx="4" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="520.0" y="312.0" font-size="18" fill="#c0392b" text-anchor="start" font-weight="700">7cm</text>
+<text x="270.0" y="370.0" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">동태평양 양쪽</text>
+<text x="270.0" y="391.0" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">서로에게 대고</text>
+<rect x="286.0" y="356.0" width="480.0" height="34.0" rx="4" fill="#1f6fb2" stroke="none" stroke-width="2"/>
+<text x="754.0" y="380.0" font-size="18" fill="#ffffff" text-anchor="end" font-weight="700">15cm 넘게</text>
+<rect x="50.0" y="418.0" width="800.0" height="50.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="450.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">기준이 다른 숫자끼리는 어림으로만 견준다</text>
+</svg>

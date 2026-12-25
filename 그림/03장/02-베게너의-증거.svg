@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">베게너의 증거</title><desc id="d">떨어진 두 대륙에서 해안선, 산맥, 화석, 옛 빙하가 이어지는 개념도</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">베게너가 모은 네 가지 증거(개념도)</text>
+<rect x="40.0" y="64.0" width="820.0" height="330.0" rx="12" fill="#e3f0f8" stroke="none" stroke-width="2"/>
+<path d="M360 90 L386 130 L414 165 L400 205 L372 245 L352 290 L338 350 L150 350 L125 250 L145 150 L200 95 Z" fill="#e9d8b4" stroke="#a98a4f" stroke-width="3"/>
+<clipPath id="a"><path d="M360 90 L386 130 L414 165 L400 205 L372 245 L352 290 L338 350 L150 350 L125 250 L145 150 L200 95 Z"/></clipPath><g clip-path="url(#a)"><rect x="100.0" y="150.0" width="700.0" height="20.0" rx="0" fill="#9b7a4b" stroke="none" stroke-width="2"/>
+<rect x="100.0" y="232.0" width="700.0" height="26.0" rx="0" fill="#9cc79a" stroke="none" stroke-width="2"/>
+<rect x="100.0" y="312.0" width="700.0" height="40.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+</g><path d="M360 90 L386 130 L414 165 L400 205 L372 245 L352 290 L338 350 L150 350 L125 250 L145 150 L200 95 Z" fill="none" stroke="#a98a4f" stroke-width="3"/>
+<path d="M520 90 L546 130 L574 165 L560 205 L532 245 L512 290 L498 350 L735 350 L770 250 L755 150 L700 95 Z" fill="#e9d8b4" stroke="#a98a4f" stroke-width="3"/>
+<clipPath id="b"><path d="M520 90 L546 130 L574 165 L560 205 L532 245 L512 290 L498 350 L735 350 L770 250 L755 150 L700 95 Z"/></clipPath><g clip-path="url(#b)"><rect x="100.0" y="150.0" width="700.0" height="20.0" rx="0" fill="#9b7a4b" stroke="none" stroke-width="2"/>
+<rect x="100.0" y="232.0" width="700.0" height="26.0" rx="0" fill="#9cc79a" stroke="none" stroke-width="2"/>
+<rect x="100.0" y="312.0" width="700.0" height="40.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+</g><path d="M520 90 L546 130 L574 165 L560 205 L532 245 L512 290 L498 350 L735 350 L770 250 L755 150 L700 95 Z" fill="none" stroke="#a98a4f" stroke-width="3"/>
+<text x="255.0" y="140.0" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">산맥</text>
+<text x="655.0" y="140.0" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">산맥</text>
+<text x="250.0" y="251.0" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">같은 화석</text>
+<text x="665.0" y="251.0" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">같은 화석</text>
+<text x="250.0" y="338.0" font-size="15" fill="#3d6f92" text-anchor="middle" font-weight="700">옛 빙하 흔적</text>
+<text x="655.0" y="338.0" font-size="15" fill="#3d6f92" text-anchor="middle" font-weight="700">옛 빙하 흔적</text>
+<text x="455.0" y="112.0" font-size="16" fill="#3d6f92" text-anchor="middle" font-weight="700">바다</text>
+<line x1="482.0" y1="205.0" x2="430.4" y2="205.0" stroke="#c0392b" stroke-width="3"/>
+<path d="M420.0 205.0 L432.8 198.6 L432.8 211.4 Z" fill="#c0392b" stroke="none" stroke-width="2"/>
+<line x1="482.0" y1="205.0" x2="539.6" y2="205.0" stroke="#c0392b" stroke-width="3"/>
+<path d="M550.0 205.0 L537.2 211.4 L537.2 198.6 Z" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="455.0" y="380.0" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="700">해안선도 맞물린다</text>
+<rect x="50.0" y="420.0" width="800.0" height="50.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="452.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">가장자리만이 아니라 글줄까지 이어진다. 한 장이었다는 뜻이다</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">판을 움직이는 힘</title><desc id="d">가라앉는 판이 끄는 힘이 크고 산맥이 미는 힘은 작다. 맨틀의 흐름은 곳에 따라 돕거나 막는다</desc>
+<rect width="900" height="480" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">판을 움직이는 힘(개념도)</text>
+<clipPath id="f"><rect x="40" y="66" width="820" height="330" rx="12"/></clipPath><g clip-path="url(#f)"><rect x="40.0" y="66.0" width="820.0" height="330.0" rx="0" fill="#e7f1f8" stroke="none" stroke-width="2"/>
+<rect x="40.0" y="150.0" width="820.0" height="260.0" rx="0" fill="#f0b489" stroke="none" stroke-width="2"/>
+<path d="M150 150 L190 122 L610 140 C680 146 720 190 742 400 L692 400 C676 230 650 196 610 184 L190 160 Z" fill="#5b6b78" stroke="none" stroke-width="2"/>
+<path d="M40 150 L150 128 L186 122 L186 160 L40 186 Z" fill="#5b6b78" stroke="none" stroke-width="2"/>
+<path d="M168 400 L184 160 L182 118 L194 118 L192 160 L212 400 Z" fill="#e8542f" stroke="none" stroke-width="2"/>
+<path d="M660 148 L700 124 L860 116 L860 190 L716 194 Z" fill="#8a6d3b" stroke="none" stroke-width="2"/>
+<line x1="722.0" y1="250.0" x2="731.7" y2="348.7" stroke="#c0392b" stroke-width="9"/>
+<path d="M734.0 372.0 L716.8 344.7 L745.5 341.9 Z" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="655.0" y="300.0" font-size="17" fill="#c0392b" text-anchor="end" font-weight="700">가라앉는 판이</text>
+<text x="655.0" y="322.0" font-size="17" fill="#c0392b" text-anchor="end" font-weight="700">끄는 힘 (크다)</text>
+<line x1="230.0" y1="142.0" x2="305.7" y2="147.0" stroke="#ffffff" stroke-width="5"/>
+<path d="M320.0 148.0 L301.9 155.6 L303.0 138.0 Z" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="238.0" y="100.0" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">산맥이 미는 힘 (작다)</text>
+<line x1="420.0" y1="164.0" x2="553.1" y2="169.3" stroke="#ffffff" stroke-width="6"/>
+<path d="M570.0 170.0 L548.8 179.6 L549.6 158.8 Z" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="122.0" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">판이 가는 쪽</text>
+<line x1="270.0" y1="250.0" x2="457.0" y2="250.0" stroke="#a0522d" stroke-width="4"/>
+<path d="M470.0 250.0 L454.0 258.0 L454.0 242.0 Z" fill="#a0522d" stroke="none" stroke-width="2"/>
+<line x1="470.0" y1="350.0" x2="283.0" y2="350.0" stroke="#a0522d" stroke-width="4"/>
+<path d="M270.0 350.0 L286.0 342.0 L286.0 358.0 Z" fill="#a0522d" stroke="none" stroke-width="2"/>
+<text x="370.0" y="284.0" font-size="16" fill="#7c3f1f" text-anchor="middle" font-weight="700">맨틀의 흐름</text>
+<text x="370.0" y="306.0" font-size="15" fill="#7c3f1f" text-anchor="middle" font-weight="400">곳에 따라 돕기도,</text>
+<text x="370.0" y="326.0" font-size="15" fill="#7c3f1f" text-anchor="middle" font-weight="400">막기도 한다</text>
+</g><text x="790.0" y="160.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="400">육지 판</text>
+<rect x="50.0" y="412.0" width="800.0" height="50.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="444.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">늘어진 식탁보처럼, 가라앉는 끝의 무게가 나머지를 끈다</text>
+</svg>

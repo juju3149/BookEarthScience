@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">자기 줄무늬</title><desc id="d">바다 산맥을 가운데 두고 자기 방향이 양쪽에 대칭으로 남은 개념도</desc>
+<rect width="900" height="480" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">바다 밑의 녹음테이프(개념도)</text>
+<rect x="450.0" y="120.0" width="39.7" height="150.0" rx="0" fill="#d9643a" stroke="none" stroke-width="2"/>
+<rect x="410.3" y="120.0" width="39.7" height="150.0" rx="0" fill="#d9643a" stroke="none" stroke-width="2"/>
+<rect x="489.1" y="120.0" width="30.5" height="150.0" rx="0" fill="#f3e3d6" stroke="none" stroke-width="2"/>
+<rect x="380.4" y="120.0" width="30.5" height="150.0" rx="0" fill="#f3e3d6" stroke="none" stroke-width="2"/>
+<rect x="519.0" y="120.0" width="55.8" height="150.0" rx="0" fill="#d9643a" stroke="none" stroke-width="2"/>
+<rect x="325.2" y="120.0" width="55.8" height="150.0" rx="0" fill="#d9643a" stroke="none" stroke-width="2"/>
+<rect x="574.2" y="120.0" width="23.6" height="150.0" rx="0" fill="#f3e3d6" stroke="none" stroke-width="2"/>
+<rect x="302.2" y="120.0" width="23.6" height="150.0" rx="0" fill="#f3e3d6" stroke="none" stroke-width="2"/>
+<rect x="597.2" y="120.0" width="46.6" height="150.0" rx="0" fill="#d9643a" stroke="none" stroke-width="2"/>
+<rect x="256.2" y="120.0" width="46.6" height="150.0" rx="0" fill="#d9643a" stroke="none" stroke-width="2"/>
+<rect x="643.2" y="120.0" width="67.3" height="150.0" rx="0" fill="#f3e3d6" stroke="none" stroke-width="2"/>
+<rect x="189.5" y="120.0" width="67.3" height="150.0" rx="0" fill="#f3e3d6" stroke="none" stroke-width="2"/>
+<rect x="709.9" y="120.0" width="35.1" height="150.0" rx="0" fill="#d9643a" stroke="none" stroke-width="2"/>
+<rect x="155.0" y="120.0" width="35.1" height="150.0" rx="0" fill="#d9643a" stroke="none" stroke-width="2"/>
+<rect x="744.4" y="120.0" width="65.0" height="150.0" rx="0" fill="#f3e3d6" stroke="none" stroke-width="2"/>
+<rect x="90.6" y="120.0" width="65.0" height="150.0" rx="0" fill="#f3e3d6" stroke="none" stroke-width="2"/>
+<path d="M91 330 L91 270 L809 270 L809 330 Z" fill="#e08a5a" stroke="none" stroke-width="2"/>
+<path d="M430 330 L450 270 L470 330 Z" fill="#ffd27a" stroke="none" stroke-width="2"/>
+<line x1="450.0" y1="104.0" x2="450.0" y2="282.0" stroke="#c0392b" stroke-width="4"/>
+<text x="450.0" y="94.0" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="700">바다 산맥의 골짜기</text>
+<line x1="330.0" y1="300.0" x2="184.3" y2="300.0" stroke="#ffffff" stroke-width="5"/>
+<path d="M170.0 300.0 L187.6 291.2 L187.6 308.8 Z" fill="#ffffff" stroke="none" stroke-width="2"/>
+<line x1="570.0" y1="300.0" x2="715.7" y2="300.0" stroke="#ffffff" stroke-width="5"/>
+<path d="M730.0 300.0 L712.4 308.8 L712.4 291.2 Z" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="450.0" y="350.0" font-size="15" fill="#b8600f" text-anchor="middle" font-weight="700">마그마</text>
+<text x="91.2" y="92.0" font-size="16" fill="#51606e" text-anchor="start" font-weight="400">오래된 바닥</text>
+<text x="808.8" y="92.0" font-size="16" fill="#51606e" text-anchor="end" font-weight="400">오래된 바닥</text>
+<rect x="170.0" y="374.0" width="22.0" height="18.0" rx="3" fill="#d9643a" stroke="none" stroke-width="2"/>
+<text x="200.0" y="389.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">지금과 같은 방향</text>
+<rect x="470.0" y="374.0" width="22.0" height="18.0" rx="3" fill="#f3e3d6" stroke="#c9a78f" stroke-width="1.5"/>
+<text x="500.0" y="389.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">남북이 뒤바뀐 방향</text>
+<rect x="50.0" y="412.0" width="800.0" height="50.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="444.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">양쪽이 거울처럼 같다. 가운데에서 생겨 갈라져 나갔다</text>
+</svg>
