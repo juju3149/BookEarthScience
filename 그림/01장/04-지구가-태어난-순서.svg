@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" width="900" height="450" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">지구가 태어난 순서</title><desc id="d">태양계 첫 알갱이부터 지구 성장, 달, 가장 오래된 지르콘까지의 시간 막대</desc>
+<rect width="900" height="450" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">지구가 태어난 순서</text>
+<line x1="215.0" y1="80.0" x2="215.0" y2="330.0" stroke="#dde4ea" stroke-width="1.5"/>
+<text x="215.0" y="352.0" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">0</text>
+<line x1="339.0" y1="80.0" x2="339.0" y2="330.0" stroke="#dde4ea" stroke-width="1.5"/>
+<text x="339.0" y="352.0" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">5천만</text>
+<line x1="463.0" y1="80.0" x2="463.0" y2="330.0" stroke="#dde4ea" stroke-width="1.5"/>
+<text x="463.0" y="352.0" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">1억</text>
+<line x1="587.0" y1="80.0" x2="587.0" y2="330.0" stroke="#dde4ea" stroke-width="1.5"/>
+<text x="587.0" y="352.0" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">1억 5천만</text>
+<line x1="711.0" y1="80.0" x2="711.0" y2="330.0" stroke="#dde4ea" stroke-width="1.5"/>
+<text x="711.0" y="352.0" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">2억</text>
+<line x1="835.0" y1="80.0" x2="835.0" y2="330.0" stroke="#dde4ea" stroke-width="1.5"/>
+<text x="835.0" y="352.0" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">2억 5천만</text>
+<text x="525.0" y="376.0" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">첫 알갱이가 생긴 뒤 흐른 시간(년)</text>
+<text x="196.0" y="104.0" font-size="17" fill="#22313f" text-anchor="end" font-weight="700">첫 알갱이</text>
+<text x="196.0" y="124.0" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">45억 6,730만 년 전</text>
+<circle cx="215.0" cy="106.0" r="10.0" fill="#d9822b" stroke="none" stroke-width="2"/>
+<text x="196.0" y="164.0" font-size="17" fill="#22313f" text-anchor="end" font-weight="700">지구의 80%</text>
+<text x="196.0" y="184.0" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">대부분 모인 때</text>
+<rect x="239.8" y="156.0" width="49.6" height="22.0" rx="5" fill="#1d7a6b" stroke="none" stroke-width="2"/>
+<rect x="298.4" y="157.8" width="168.2" height="20.8" rx="2" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="301.4" y="173.0" font-size="16" fill="#1d7a6b" text-anchor="start" font-weight="700">1천만~3천만 년 만에</text>
+<text x="196.0" y="224.0" font-size="17" fill="#22313f" text-anchor="end" font-weight="700">달</text>
+<text x="196.0" y="244.0" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">연구마다 다르다</text>
+<rect x="307.5" y="216.0" width="248.0" height="22.0" rx="5" fill="#c9d3dc" stroke="none" stroke-width="2"/>
+<circle cx="357.1" cy="227.0" r="9.0" fill="#51606e" stroke="none" stroke-width="2"/>
+<rect x="564.5" y="219.7" width="136.2" height="18.2" rx="2" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="567.5" y="233.0" font-size="14" fill="#51606e" text-anchor="start" font-weight="400">점은 2017년 연구,</text>
+<rect x="564.5" y="237.7" width="142.1" height="18.2" rx="2" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="567.5" y="251.0" font-size="14" fill="#51606e" text-anchor="start" font-weight="400">막대는 2024년 연구</text>
+<text x="196.0" y="284.0" font-size="17" fill="#22313f" text-anchor="end" font-weight="700">가장 오래된</text>
+<text x="196.0" y="304.0" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">지르콘 모래알</text>
+<circle cx="629.9" cy="286.0" r="10.0" fill="#6b55b0" stroke="none" stroke-width="2"/>
+<rect x="644.9" y="276.8" width="119.3" height="20.8" rx="2" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="647.9" y="292.0" font-size="16" fill="#6b55b0" text-anchor="start" font-weight="700">약 44억 년 전</text>
+<rect x="50.0" y="388.0" width="800.0" height="50.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="420.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">지구는 45억 년 인생의 첫 1% 안에 대부분 자랐다</text>
+</svg>

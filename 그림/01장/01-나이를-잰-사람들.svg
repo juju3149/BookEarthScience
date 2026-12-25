@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">지구의 나이를 잰 사람들</title><desc id="d">어셔 6천 년, 켈빈 2천만에서 4억 년, 페리 30억 년까지, 볼트우드 22억 년 이상, 패터슨 45억 5천만 년을 로그 눈금에 나타낸 그림</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">지구의 나이를 잰 사람들</text>
+<line x1="260.0" y1="84.0" x2="260.0" y2="388.0" stroke="#dde4ea" stroke-width="1.5"/>
+<text x="260.0" y="410.0" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">1천</text>
+<line x1="342.9" y1="84.0" x2="342.9" y2="388.0" stroke="#dde4ea" stroke-width="1.5"/>
+<text x="342.9" y="410.0" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">1만</text>
+<line x1="425.7" y1="84.0" x2="425.7" y2="388.0" stroke="#dde4ea" stroke-width="1.5"/>
+<text x="425.7" y="410.0" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">10만</text>
+<line x1="508.6" y1="84.0" x2="508.6" y2="388.0" stroke="#dde4ea" stroke-width="1.5"/>
+<text x="508.6" y="410.0" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">100만</text>
+<line x1="591.4" y1="84.0" x2="591.4" y2="388.0" stroke="#dde4ea" stroke-width="1.5"/>
+<text x="591.4" y="410.0" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">1천만</text>
+<line x1="674.3" y1="84.0" x2="674.3" y2="388.0" stroke="#dde4ea" stroke-width="1.5"/>
+<text x="674.3" y="410.0" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">1억</text>
+<line x1="757.1" y1="84.0" x2="757.1" y2="388.0" stroke="#dde4ea" stroke-width="1.5"/>
+<text x="757.1" y="410.0" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">10억</text>
+<line x1="840.0" y1="84.0" x2="840.0" y2="388.0" stroke="#dde4ea" stroke-width="1.5"/>
+<text x="840.0" y="410.0" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">100억</text>
+<text x="550.0" y="434.0" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">지구의 나이(년). 한 칸마다 열 배</text>
+<text x="236.0" y="110.0" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">어셔</text>
+<text x="236.0" y="131.0" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">1650년, 성경의 족보</text>
+<circle cx="322.3" cy="111.0" r="10.0" fill="#8a6d3b" stroke="none" stroke-width="2"/>
+<rect x="339.3" y="101.8" width="83.8" height="20.8" rx="2" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="342.3" y="117.0" font-size="16" fill="#8a6d3b" text-anchor="start" font-weight="700">약 6천 년</text>
+<text x="236.0" y="170.0" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">켈빈</text>
+<text x="236.0" y="191.0" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">1863년, 식는 공</text>
+<rect x="622.9" y="161.0" width="101.2" height="20.0" rx="10" fill="#c0392b" stroke="none" stroke-width="2"/>
+<rect x="482.2" y="161.8" width="131.8" height="20.8" rx="2" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="610.9" y="177.0" font-size="16" fill="#c0392b" text-anchor="end" font-weight="700">2,400만~4억 년</text>
+<text x="236.0" y="230.0" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">페리</text>
+<text x="236.0" y="251.0" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">1895년, 속이 움직이는 공</text>
+<line x1="697.1" y1="231.0" x2="784.7" y2="231.0" stroke="#d9822b" stroke-width="4" stroke-dasharray="7 6"/>
+<circle cx="796.7" cy="231.0" r="8.0" fill="#ffffff" stroke="#d9822b" stroke-width="4"/>
+<rect x="562.1" y="221.8" width="126.0" height="20.8" rx="2" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="685.1" y="237.0" font-size="16" fill="#d9822b" text-anchor="end" font-weight="700">30억 년도 가능</text>
+<text x="236.0" y="290.0" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">볼트우드</text>
+<text x="236.0" y="311.0" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">1907년, 돌 속의 납</text>
+<circle cx="785.5" cy="291.0" r="10.0" fill="#1d7a6b" stroke="none" stroke-width="2"/>
+<rect x="616.6" y="281.8" width="151.9" height="20.8" rx="2" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="765.5" y="297.0" font-size="16" fill="#1d7a6b" text-anchor="end" font-weight="700">돌 하나가 22억 년</text>
+<text x="236.0" y="350.0" font-size="18" fill="#22313f" text-anchor="end" font-weight="700">패터슨</text>
+<text x="236.0" y="371.0" font-size="14" fill="#51606e" text-anchor="end" font-weight="400">1956년, 운석의 납</text>
+<circle cx="811.7" cy="351.0" r="10.0" fill="#1f6fb2" stroke="none" stroke-width="2"/>
+<rect x="675.4" y="341.8" width="119.3" height="20.8" rx="2" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="791.7" y="357.0" font-size="16" fill="#1f6fb2" text-anchor="end" font-weight="700">45억 5천만 년</text>
+<line x1="811.6" y1="70.0" x2="811.6" y2="388.0" stroke="#1f6fb2" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="807.6" y="66.0" font-size="14" fill="#1f6fb2" text-anchor="middle" font-weight="700">오늘의 답 45억 4천만</text>
+<text x="450.0" y="472.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">켈빈의 셈은 맞았다. 굳은 공이라는 가정이 틀렸다</text>
+</svg>

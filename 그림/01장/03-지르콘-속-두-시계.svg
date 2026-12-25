@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">지르콘 속 두 시계</title><desc id="d">지르콘 안의 우라늄 238은 49퍼센트, 우라늄 235는 1퍼센트가 남은 모습</desc>
+<rect width="900" height="470" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">지르콘 한 알에 든 시계 두 개</text>
+<path d="M160 100 L215 140 L215 290 L160 330 L105 290 L105 140 Z" fill="#f6e3c5" stroke="#b98a3e" stroke-width="3"/>
+<path d="M105 140 L160 160 L215 140 M160 160 L160 275 M105 290 L160 275 L215 290" fill="none" stroke="#d3ab69" stroke-width="2"/>
+<text x="160.0" y="360.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">지르콘</text>
+<text x="160.0" y="384.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">우라늄은 들이고</text>
+<text x="160.0" y="404.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">납은 거의 막는다</text>
+<text x="290.0" y="112.0" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">우라늄 238 시계</text>
+<text x="850.0" y="112.0" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">반감기 45억 년. 납 206이 된다</text>
+<rect x="290.0" y="126.0" width="560.0" height="46.0" rx="5" fill="#dfe3e8" stroke="none" stroke-width="2"/>
+<rect x="290.0" y="126.0" width="276.6" height="46.0" rx="5" fill="#6b55b0" stroke="none" stroke-width="2"/>
+<text x="428.3" y="156.0" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="700">남은 우라늄 49%</text>
+<text x="708.3" y="156.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="400">납으로 바뀐 몫 51%</text>
+<text x="290.0" y="242.0" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">우라늄 235 시계</text>
+<text x="850.0" y="242.0" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">반감기 7억 400만 년. 납 207이 된다</text>
+<rect x="290.0" y="256.0" width="560.0" height="46.0" rx="5" fill="#dfe3e8" stroke="none" stroke-width="2"/>
+<rect x="290.0" y="256.0" width="6.4" height="46.0" rx="2" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="312.0" y="286.0" font-size="18" fill="#c0392b" text-anchor="start" font-weight="700">남은 우라늄 1%</text>
+<text x="650.0" y="286.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="400">납으로 바뀐 몫 99%</text>
+<text x="570.0" y="352.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">45억 4천만 년이 지났을 때의 셈</text>
+<rect x="270.0" y="372.0" width="580.0" height="72.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="560.0" y="402.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">두 시계의 나이가 같으면 믿을 만하다</text>
+<text x="560.0" y="428.0" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">다르면 납이 샜거나 다시 달궈졌다는 신호</text>
+</svg>

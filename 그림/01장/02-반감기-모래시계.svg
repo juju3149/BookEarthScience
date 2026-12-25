@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">반감기 모래시계</title><desc id="d">우라늄 238이 반감기마다 100, 50, 25, 12.5로 줄고 납이 늘어나는 막대</desc>
+<rect width="900" height="440" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">반감기: 남은 것의 절반이 바뀐다</text>
+<rect x="290.0" y="62.0" width="18.0" height="18.0" rx="3" fill="#6b55b0" stroke="none" stroke-width="2"/>
+<text x="316.0" y="77.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">남은 우라늄 238</text>
+<rect x="490.0" y="62.0" width="18.0" height="18.0" rx="3" fill="#c9ced4" stroke="none" stroke-width="2"/>
+<text x="516.0" y="77.0" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">바뀌어 생긴 납 206</text>
+<rect x="90.0" y="100.0" width="130.0" height="200.0" rx="4" fill="#c9ced4" stroke="none" stroke-width="2"/>
+<rect x="90.0" y="100.0" width="130.0" height="200.0" rx="4" fill="#6b55b0" stroke="none" stroke-width="2"/>
+<text x="155.0" y="207.0" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">100%</text>
+<text x="155.0" y="328.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">처음</text>
+<text x="155.0" y="350.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">0년</text>
+<line x1="232.0" y1="200.0" x2="256.0" y2="200.0" stroke="#51606e" stroke-width="3"/>
+<path d="M266 200 L254 193 L254 207 Z" fill="#51606e" stroke="none" stroke-width="2"/>
+<rect x="280.0" y="100.0" width="130.0" height="200.0" rx="4" fill="#c9ced4" stroke="none" stroke-width="2"/>
+<rect x="280.0" y="200.0" width="130.0" height="100.0" rx="4" fill="#6b55b0" stroke="none" stroke-width="2"/>
+<text x="345.0" y="257.0" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">50%</text>
+<text x="345.0" y="328.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">반감기 1번</text>
+<text x="345.0" y="350.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">45억 년</text>
+<line x1="422.0" y1="200.0" x2="446.0" y2="200.0" stroke="#51606e" stroke-width="3"/>
+<path d="M456 200 L444 193 L444 207 Z" fill="#51606e" stroke="none" stroke-width="2"/>
+<rect x="470.0" y="100.0" width="130.0" height="200.0" rx="4" fill="#c9ced4" stroke="none" stroke-width="2"/>
+<rect x="470.0" y="250.0" width="130.0" height="50.0" rx="4" fill="#6b55b0" stroke="none" stroke-width="2"/>
+<text x="535.0" y="282.0" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">25%</text>
+<text x="535.0" y="328.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">반감기 2번</text>
+<text x="535.0" y="350.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">90억 년</text>
+<line x1="612.0" y1="200.0" x2="636.0" y2="200.0" stroke="#51606e" stroke-width="3"/>
+<path d="M646 200 L634 193 L634 207 Z" fill="#51606e" stroke="none" stroke-width="2"/>
+<rect x="660.0" y="100.0" width="130.0" height="200.0" rx="4" fill="#c9ced4" stroke="none" stroke-width="2"/>
+<rect x="660.0" y="275.0" width="130.0" height="25.0" rx="4" fill="#6b55b0" stroke="none" stroke-width="2"/>
+<text x="725.0" y="293.5" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="700">12.5%</text>
+<text x="725.0" y="328.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">반감기 3번</text>
+<text x="725.0" y="350.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">134억 년</text>
+<rect x="50.0" y="372.0" width="800.0" height="50.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="404.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">두 번 지나도 다 없어지지 않는다. 4분의 1이 남는다</text>
+</svg>
