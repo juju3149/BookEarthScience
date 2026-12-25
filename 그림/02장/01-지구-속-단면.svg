@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">지구 속 단면</title><desc id="d">지각, 맨틀, 외핵, 내핵의 깊이와 두께를 실제 비율로 그린 단면</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">지구 속 단면</text>
+<circle cx="262.0" cy="300.0" r="205.0" fill="#8a6d3b" stroke="none" stroke-width="2"/>
+<circle cx="262.0" cy="300.0" r="203.7" fill="#cf6a42" stroke="none" stroke-width="2"/>
+<circle cx="262.0" cy="300.0" r="112.0" fill="#f2b134" stroke="none" stroke-width="2"/>
+<circle cx="262.0" cy="300.0" r="40.9" fill="#fbe7a1" stroke="none" stroke-width="2"/>
+<text x="262.0" y="306.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">내핵</text>
+<text x="262.0" y="228.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">외핵</text>
+<text x="262.0" y="152.0" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="700">맨틀</text>
+<line x1="355.3" y1="118.0" x2="520.0" y2="118.0" stroke="#22313f" stroke-width="1.6"/>
+<circle cx="355.3" cy="118.0" r="4.5" fill="#22313f" stroke="none" stroke-width="2"/>
+<text x="532.0" y="114.0" font-size="19" fill="#8a6d3b" text-anchor="start" font-weight="700">지각</text>
+<text x="582.0" y="114.0" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">0~40km 안팎</text>
+<text x="532.0" y="138.0" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">굳은 돌. 곳마다 두께가 다르다</text>
+<line x1="380.5" y1="206.0" x2="520.0" y2="206.0" stroke="#22313f" stroke-width="1.6"/>
+<circle cx="380.5" cy="206.0" r="4.5" fill="#22313f" stroke="none" stroke-width="2"/>
+<text x="532.0" y="202.0" font-size="19" fill="#cf6a42" text-anchor="start" font-weight="700">맨틀</text>
+<text x="582.0" y="202.0" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">약 2,890km까지</text>
+<text x="532.0" y="226.0" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">굳은 돌. 아주 천천히 흐른다</text>
+<line x1="339.0" y1="294.0" x2="520.0" y2="294.0" stroke="#22313f" stroke-width="1.6"/>
+<circle cx="339.0" cy="294.0" r="4.5" fill="#22313f" stroke="none" stroke-width="2"/>
+<text x="532.0" y="290.0" font-size="19" fill="#c98a10" text-anchor="start" font-weight="700">외핵</text>
+<text x="582.0" y="290.0" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">2,890~5,100km</text>
+<text x="532.0" y="314.0" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">녹은 쇠. 자기장을 만든다</text>
+<line x1="279.3" y1="314.5" x2="520.0" y2="382.0" stroke="#22313f" stroke-width="1.6"/>
+<circle cx="279.3" cy="314.5" r="4.5" fill="#22313f" stroke="none" stroke-width="2"/>
+<text x="532.0" y="378.0" font-size="19" fill="#8b7a2a" text-anchor="start" font-weight="700">내핵</text>
+<text x="582.0" y="378.0" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">5,100~6,370km</text>
+<text x="532.0" y="402.0" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">굳은 쇠</text>
+<rect x="520.0" y="424.0" width="340.0" height="56.0" rx="8" fill="#f3f7fa" stroke="#c5d0d9" stroke-width="2"/>
+<text x="690.0" y="447.0" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">가장 깊은 구멍 12km는 이 그림에서</text>
+<text x="690.0" y="469.0" font-size="15" fill="#22313f" text-anchor="middle" font-weight="700">맨 바깥 테두리보다 얇다</text>
+<text x="450.0" y="540.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">중심까지 6,371km. 사람은 그 0.2%도 내려가지 못했다</text>
+</svg>

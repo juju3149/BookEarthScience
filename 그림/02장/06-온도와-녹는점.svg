@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">온도와 녹는점</title><desc id="d">깊이에 따른 온도와 녹는 온도. 외핵에서는 온도가 높고 내핵에서는 녹는 온도가 높다</desc>
+<rect width="900" height="540" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">온도와 녹는점의 줄다리기(개념도)</text>
+<rect x="100.0" y="92.0" width="317.5" height="338.0" rx="0" fill="#fbeee6" stroke="none" stroke-width="2"/>
+<text x="258.8" y="116.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">맨틀(고체)</text>
+<rect x="417.5" y="92.0" width="242.8" height="338.0" rx="0" fill="#fff1cc" stroke="none" stroke-width="2"/>
+<text x="538.9" y="116.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">외핵(액체)</text>
+<rect x="660.4" y="92.0" width="139.6" height="338.0" rx="0" fill="#eef0f3" stroke="none" stroke-width="2"/>
+<text x="730.2" y="116.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">내핵(고체)</text>
+<line x1="100.0" y1="430.0" x2="800.0" y2="430.0" stroke="#51606e" stroke-width="2"/>
+<line x1="100.0" y1="92.0" x2="100.0" y2="430.0" stroke="#51606e" stroke-width="2"/>
+<line x1="100.0" y1="430.0" x2="100.0" y2="438.0" stroke="#51606e" stroke-width="2"/>
+<text x="100.0" y="458.0" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">0</text>
+<line x1="417.5" y1="430.0" x2="417.5" y2="438.0" stroke="#51606e" stroke-width="2"/>
+<text x="417.5" y="458.0" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">2,890</text>
+<line x1="660.4" y1="430.0" x2="660.4" y2="438.0" stroke="#51606e" stroke-width="2"/>
+<text x="660.4" y="458.0" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">5,100</text>
+<line x1="800.0" y1="430.0" x2="800.0" y2="438.0" stroke="#51606e" stroke-width="2"/>
+<text x="800.0" y="458.0" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">6,371</text>
+<text x="450.0" y="482.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">깊이(km)</text>
+<text x="92.0" y="88.0" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">뜨겁다</text>
+<text x="92.0" y="430.0" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">차갑다</text>
+<path d="M100.0 430.0 L113.2 370.4 L172.5 352.1 L385.7 315.4 L417.5 246.7 L660.4 159.6 L800.0 152.7" fill="none" stroke="#c0392b" stroke-width="5"/>
+<path d="M100.0 375.0 L172.5 320.0 L297.8 260.4 L417.5 214.6" fill="none" stroke="#1f6fb2" stroke-width="4" stroke-dasharray="9 6"/>
+<path d="M417.5 297.1 L539.5 230.6 L660.4 159.6 L800.0 120.6" fill="none" stroke="#1f6fb2" stroke-width="4" stroke-dasharray="9 6"/>
+<circle cx="660.4" cy="159.6" r="9.0" fill="#ffffff" stroke="#22313f" stroke-width="3"/>
+<text x="264.8" y="379.6" font-size="17" fill="#c0392b" text-anchor="middle" font-weight="700">땅속의 온도</text>
+<text x="215.4" y="260.4" font-size="17" fill="#1f6fb2" text-anchor="middle" font-weight="700">돌이 녹는 온도</text>
+<text x="575.7" y="269.6" font-size="17" fill="#1f6fb2" text-anchor="middle" font-weight="700">쇠가 녹는 온도</text>
+<text x="668.4" y="205.4" font-size="15" fill="#22313f" text-anchor="start" font-weight="700">여기서 앞지른다</text>
+<text x="450.0" y="518.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">빨간 선이 위면 녹고, 파란 점선이 위면 굳는다</text>
+</svg>

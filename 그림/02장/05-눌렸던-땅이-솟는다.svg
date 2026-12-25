@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">눌렸던 땅이 솟는다</title><desc id="d">얼음이 땅을 누르고, 맨틀이 밀려나고, 얼음이 녹은 뒤 되돌아오는 세 장면</desc>
+<rect width="900" height="430" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">눌렸던 땅이 솟는다(개념도)</text>
+<clipPath id="k0"><rect x="34" y="66" width="264" height="234" rx="12"/></clipPath><g clip-path="url(#k0)"><rect x="34.0" y="66.0" width="264.0" height="234.0" rx="0" fill="#e7f1f8" stroke="none" stroke-width="2"/>
+<path d="M34 168 C104 168 104 214 166.0 214 S228 168 298 168 V300 H34 Z" fill="#8a6d3b" stroke="none" stroke-width="2"/>
+<path d="M34 202 C104 202 104 248 166.0 248 S228 202 298 202 V300 H34 Z" fill="#e08a5a" stroke="none" stroke-width="2"/>
+<path d="M74 174 C94 84 238 84 258 174 C228 190 218 214 166.0 214 S104 190 74 174 Z" fill="#ffffff" stroke="#9db9cc" stroke-width="2"/>
+</g><text x="166.0" y="142.0" font-size="18" fill="#3d6f92" text-anchor="middle" font-weight="700">얼음</text>
+<line x1="144.0" y1="274.0" x2="100.0" y2="274.0" stroke="#ffffff" stroke-width="4"/>
+<path d="M84.0 274.0 L100.0 266.0 L100.0 282.0 Z" fill="#ffffff" stroke="none" stroke-width="2"/>
+<line x1="188.0" y1="274.0" x2="232.0" y2="274.0" stroke="#ffffff" stroke-width="4"/>
+<path d="M248.0 274.0 L232.0 282.0 L232.0 266.0 Z" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="48.0" y="192.0" font-size="14" fill="#ffffff" text-anchor="start" font-weight="700">지각</text>
+<text x="48.0" y="230.0" font-size="14" fill="#ffffff" text-anchor="start" font-weight="700">맨틀</text>
+<text x="166.0" y="330.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">1. 얼음이 누른다</text>
+<text x="166.0" y="354.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">맨틀이 옆으로 밀려난다</text>
+<clipPath id="k1"><rect x="318" y="66" width="264" height="234" rx="12"/></clipPath><g clip-path="url(#k1)"><rect x="318.0" y="66.0" width="264.0" height="234.0" rx="0" fill="#e7f1f8" stroke="none" stroke-width="2"/>
+<path d="M318 168 C388 168 388 214 450.0 214 S512 168 582 168 V300 H318 Z" fill="#8a6d3b" stroke="none" stroke-width="2"/>
+<path d="M318 202 C388 202 388 248 450.0 248 S512 202 582 202 V300 H318 Z" fill="#e08a5a" stroke="none" stroke-width="2"/>
+<path d="M384 185 C408 208 418 214 450.0 214 S492 208 516 185 Z" fill="#7fb4da" stroke="none" stroke-width="2"/>
+</g><text x="450.0" y="150.0" font-size="15" fill="#3d6f92" text-anchor="middle" font-weight="400">녹은 물</text>
+<text x="332.0" y="192.0" font-size="14" fill="#ffffff" text-anchor="start" font-weight="700">지각</text>
+<text x="332.0" y="230.0" font-size="14" fill="#ffffff" text-anchor="start" font-weight="700">맨틀</text>
+<text x="450.0" y="330.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">2. 얼음이 녹는다</text>
+<text x="450.0" y="354.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">땅은 아직 눌려 있다</text>
+<clipPath id="k2"><rect x="602" y="66" width="264" height="234" rx="12"/></clipPath><g clip-path="url(#k2)"><rect x="602.0" y="66.0" width="264.0" height="234.0" rx="0" fill="#e7f1f8" stroke="none" stroke-width="2"/>
+<path d="M602 168 C672 168 672 186 734.0 186 S796 168 866 168 V300 H602 Z" fill="#8a6d3b" stroke="none" stroke-width="2"/>
+<path d="M602 202 C672 202 672 220 734.0 220 S796 202 866 202 V300 H602 Z" fill="#e08a5a" stroke="none" stroke-width="2"/>
+</g><line x1="652.0" y1="274.0" x2="694.0" y2="274.0" stroke="#ffffff" stroke-width="4"/>
+<path d="M710.0 274.0 L694.0 282.0 L694.0 266.0 Z" fill="#ffffff" stroke="none" stroke-width="2"/>
+<line x1="816.0" y1="274.0" x2="774.0" y2="274.0" stroke="#ffffff" stroke-width="4"/>
+<path d="M758.0 274.0 L774.0 266.0 L774.0 282.0 Z" fill="#ffffff" stroke="none" stroke-width="2"/>
+<line x1="734.0" y1="166.0" x2="734.0" y2="128.0" stroke="#22313f" stroke-width="4"/>
+<path d="M734.0 112.0 L742.8 129.6 L725.2 129.6 Z" fill="#22313f" stroke="none" stroke-width="2"/>
+<text x="616.0" y="192.0" font-size="14" fill="#ffffff" text-anchor="start" font-weight="700">지각</text>
+<text x="616.0" y="230.0" font-size="14" fill="#ffffff" text-anchor="start" font-weight="700">맨틀</text>
+<text x="734.0" y="330.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">3. 천천히 솟는다</text>
+<text x="734.0" y="354.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">맨틀이 되돌아온다</text>
+<text x="450.0" y="404.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">허드슨만 처칠은 지금도 한 해에 11.4mm씩 솟는다</text>
+</svg>

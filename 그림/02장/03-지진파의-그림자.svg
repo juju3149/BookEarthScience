@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">지진파의 그림자</title><desc id="d">왼쪽은 S파, 오른쪽은 P파의 길과 그림자 지대. 핵에 막히거나 꺾인다</desc>
+<rect width="900" height="640" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">핵이 만드는 그림자(개념도)</text>
+<circle cx="450.0" cy="330.0" r="210.0" fill="#f6dccb" stroke="#8a6d3b" stroke-width="3"/>
+<circle cx="450.0" cy="330.0" r="114.7" fill="#f8d98a" stroke="#c98a10" stroke-width="2"/>
+<circle cx="450.0" cy="330.0" r="41.9" fill="#fff3c9" stroke="#c98a10" stroke-width="2"/>
+<path d="M233.7 379.9 A222 222 0 0 0 450.0 552.0" fill="none" stroke="#c0392b" stroke-width="12"/>
+<path d="M666.3 379.9 A222 222 0 0 1 561.0 522.3" fill="none" stroke="#1f6fb2" stroke-width="12"/>
+<path d="M450.0 120.0 Q394.0 176.0 315.0 169.1" fill="none" stroke="#c0392b" stroke-width="2.6"/>
+<path d="M315.0 169.1 L326.7 164.5 L325.7 175.7 Z" fill="#c0392b" stroke="none" stroke-width="2"/>
+<path d="M450.0 120.0 Q506.0 176.0 585.0 169.1" fill="none" stroke="#1f6fb2" stroke-width="2.6"/>
+<path d="M585.0 169.1 L574.3 175.7 L573.3 164.5 Z" fill="#1f6fb2" stroke="none" stroke-width="2"/>
+<path d="M450.0 120.0 Q375.2 223.2 252.7 258.2" fill="none" stroke="#c0392b" stroke-width="2.6"/>
+<path d="M252.7 258.2 L261.9 249.7 L265.0 260.5 Z" fill="#c0392b" stroke="none" stroke-width="2"/>
+<path d="M450.0 120.0 Q524.8 223.2 647.3 258.2" fill="none" stroke="#1f6fb2" stroke-width="2.6"/>
+<path d="M647.3 258.2 L635.0 260.5 L638.1 249.7 Z" fill="#1f6fb2" stroke="none" stroke-width="2"/>
+<path d="M450.0 120.0 Q368.2 265.0 245.4 377.2" fill="none" stroke="#c0392b" stroke-width="2.6"/>
+<path d="M245.4 377.2 L249.9 365.6 L257.4 373.8 Z" fill="#c0392b" stroke="none" stroke-width="2"/>
+<path d="M450.0 120.0 Q531.8 265.0 654.6 377.2" fill="none" stroke="#1f6fb2" stroke-width="2.6"/>
+<path d="M654.6 377.2 L642.6 373.8 L650.1 365.6 Z" fill="#1f6fb2" stroke="none" stroke-width="2"/>
+<line x1="450.0" y1="120.0" x2="396.1" y2="228.7" stroke="#c0392b" stroke-width="2.6"/>
+<line x1="388.1" y1="220.7" x2="404.1" y2="236.7" stroke="#c0392b" stroke-width="4"/>
+<line x1="388.1" y1="236.7" x2="404.1" y2="220.7" stroke="#c0392b" stroke-width="4"/>
+<path d="M450.0 120.0 L512.5 233.8 L548.4 389.1 L542.1 518.7" fill="none" stroke="#1f6fb2" stroke-width="2.6"/>
+<path d="M542.1 518.7 L537.0 507.3 L548.2 507.8 Z" fill="#1f6fb2" stroke="none" stroke-width="2"/>
+<path d="M450.0 120.0 L489.2 222.2 L514.2 425.1 L500.8 533.8" fill="none" stroke="#1f6fb2" stroke-width="2.6"/>
+<path d="M500.8 533.8 L496.6 522.0 L507.7 523.3 Z" fill="#1f6fb2" stroke="none" stroke-width="2"/>
+<path d="M450.0 120.0 L479.7 219.2 L487.7 311.6 L555.6 374.8 L615.5 459.3" fill="none" stroke="#1d7a6b" stroke-width="3" stroke-dasharray="7 5"/>
+<path d="M615.5 459.3 L602.9 452.5 L613.3 445.1 Z" fill="#1d7a6b" stroke="none" stroke-width="2"/>
+<circle cx="450.0" cy="120.0" r="9.0" fill="#d9822b" stroke="#ffffff" stroke-width="2"/>
+<text x="450.0" y="102.0" font-size="16" fill="#b8600f" text-anchor="middle" font-weight="700">지진이 난 곳</text>
+<text x="388.0" y="392.0" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">외핵</text>
+<text x="448.0" y="336.0" font-size="15" fill="#22313f" text-anchor="middle" font-weight="700">내핵</text>
+<text x="300.0" y="360.0" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">맨틀</text>
+<text x="120.0" y="120.0" font-size="20" fill="#c0392b" text-anchor="middle" font-weight="700">왼쪽: S파</text>
+<text x="120.0" y="146.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">핵에서 막힌다</text>
+<text x="780.0" y="120.0" font-size="20" fill="#1f6fb2" text-anchor="middle" font-weight="700">오른쪽: P파</text>
+<text x="780.0" y="146.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">핵에서 꺾인다</text>
+<text x="118.0" y="466.0" font-size="18" fill="#c0392b" text-anchor="middle" font-weight="700">S파 그림자</text>
+<text x="118.0" y="490.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">103°부터 반대편까지</text>
+<text x="778.0" y="418.0" font-size="18" fill="#1f6fb2" text-anchor="middle" font-weight="700">P파 그림자</text>
+<text x="778.0" y="442.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">103°에서 150°까지</text>
+<text x="778.0" y="490.0" font-size="16" fill="#1d7a6b" text-anchor="middle" font-weight="700">초록 점선:</text>
+<text x="778.0" y="512.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">그림자 속의 희미한 떨림</text>
+<text x="778.0" y="533.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">내핵에 튕긴 파</text>
+<text x="450.0" y="616.0" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">S파가 막히니 외핵은 액체, 희미한 떨림이 있으니 그 속에 내핵</text>
+</svg>
