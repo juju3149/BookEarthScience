@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">돌은 돌고 돈다</title><desc id="d">마그마, 화성암, 퇴적물, 퇴적암, 변성암이 서로 이어진 순환</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">돌은 돌고 돈다(개념도)</text>
+<line x1="358.0" y1="397.1" x2="279.2" y2="369.0" stroke="#c0392b" stroke-width="4"/>
+<path d="M265.8 364.2 L285.3 361.8 L279.4 378.4 Z" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="262.0" y="408.0" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="700">식어 굳는다</text>
+<line x1="187.1" y1="294.0" x2="235.1" y2="192.5" stroke="#1f6fb2" stroke-width="4"/>
+<path d="M241.2 179.6 L241.7 199.3 L225.7 191.8 Z" fill="#1f6fb2" stroke="none" stroke-width="2"/>
+<text x="128.0" y="240.0" font-size="16" fill="#1f6fb2" text-anchor="middle" font-weight="700">부서져 나른다</text>
+<line x1="352.0" y1="140.0" x2="529.7" y2="140.0" stroke="#1f6fb2" stroke-width="4"/>
+<path d="M544.0 140.0 L526.4 148.8 L526.4 131.2 Z" fill="#1f6fb2" stroke="none" stroke-width="2"/>
+<text x="450.0" y="124.0" font-size="16" fill="#1f6fb2" text-anchor="middle" font-weight="700">쌓여 다져지고 붙는다</text>
+<line x1="657.1" y1="176.0" x2="705.1" y2="277.5" stroke="#c0392b" stroke-width="4"/>
+<path d="M711.2 290.4 L695.7 278.2 L711.7 270.7 Z" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="772.0" y="240.0" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="700">눌리고 뜨거워진다</text>
+<line x1="638.0" y1="362.9" x2="559.2" y2="391.0" stroke="#c0392b" stroke-width="4"/>
+<path d="M545.8 395.8 L559.4 381.6 L565.3 398.2 Z" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="640.0" y="408.0" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="700">녹는다</text>
+<line x1="262.0" y1="330.0" x2="619.7" y2="330.0" stroke="#7c3f1f" stroke-width="4"/>
+<path d="M634.0 330.0 L616.4 338.8 L616.4 321.2 Z" fill="#7c3f1f" stroke="none" stroke-width="2"/>
+<text x="450.0" y="318.0" font-size="16" fill="#7c3f1f" text-anchor="middle" font-weight="700">바로 변성되기도 한다</text>
+<line x1="664.0" y1="300.0" x2="365.0" y2="170.0" stroke="#1f6fb2" stroke-width="3" stroke-dasharray="8 7"/>
+<path d="M352.0 164.0 L369.9 163.1 L363.5 177.7 Z" fill="#1f6fb2" stroke="none" stroke-width="2"/>
+<rect x="446.9" y="220.8" width="146.2" height="20.8" rx="2" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="520.0" y="236.0" font-size="16" fill="#1f6fb2" text-anchor="middle" font-weight="700">솟아올라 부서진다</text>
+<rect x="362.0" y="398.0" width="176.0" height="64.0" rx="16" fill="#e8542f" stroke="#6b7378" stroke-width="2"/>
+<text x="450.0" y="437.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">마그마</text>
+<rect x="82.0" y="298.0" width="176.0" height="64.0" rx="16" fill="#ecd9cf" stroke="#6b7378" stroke-width="2"/>
+<text x="170.0" y="337.0" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">화성암</text>
+<rect x="172.0" y="108.0" width="176.0" height="64.0" rx="16" fill="#e8d5a8" stroke="#6b7378" stroke-width="2"/>
+<text x="260.0" y="147.0" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">부서진 알갱이</text>
+<rect x="552.0" y="108.0" width="176.0" height="64.0" rx="16" fill="#dcc48f" stroke="#6b7378" stroke-width="2"/>
+<text x="640.0" y="147.0" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">퇴적암</text>
+<rect x="642.0" y="298.0" width="176.0" height="64.0" rx="16" fill="#8f9aa0" stroke="#6b7378" stroke-width="2"/>
+<text x="730.0" y="337.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">변성암</text>
+<rect x="50.0" y="488.0" width="800.0" height="50.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="520.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">빨강은 지구 속의 열이, 파랑은 태양이 돌리는 물이 하는 일</text>
+</svg>

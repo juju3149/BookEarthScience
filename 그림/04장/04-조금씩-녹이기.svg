@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" width="900" height="450" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">조금씩 녹이기</title><desc id="d">맨틀을 조금 녹이면 현무암질, 지각을 다시 녹이면 화강암질 마그마가 나온다</desc>
+<rect width="900" height="450" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">녹을 때마다 규산이 많아진다(개념도)</text>
+<rect x="50.0" y="86.0" width="220.0" height="170.0" rx="14" fill="#6f8f4e" stroke="#6b7378" stroke-width="2"/>
+<text x="160.0" y="132.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">맨틀의 돌</text>
+<text x="160.0" y="164.0" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="400">감람암</text>
+<text x="160.0" y="204.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="400">규산 가장 적다</text>
+<line x1="276.0" y1="171.0" x2="314.5" y2="171.0" stroke="#e8542f" stroke-width="8"/>
+<path d="M334.0 171.0 L310.0 183.0 L310.0 159.0 Z" fill="#e8542f" stroke="none" stroke-width="2"/>
+<rect x="340.0" y="86.0" width="220.0" height="170.0" rx="14" fill="#4a4f55" stroke="#6b7378" stroke-width="2"/>
+<text x="450.0" y="132.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700">바다 지각</text>
+<text x="450.0" y="164.0" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="400">현무암</text>
+<text x="450.0" y="204.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="400">규산 45~53%</text>
+<line x1="566.0" y1="171.0" x2="604.5" y2="171.0" stroke="#e8542f" stroke-width="8"/>
+<path d="M624.0 171.0 L600.0 183.0 L600.0 159.0 Z" fill="#e8542f" stroke="none" stroke-width="2"/>
+<rect x="630.0" y="86.0" width="220.0" height="170.0" rx="14" fill="#ecd9cf" stroke="#6b7378" stroke-width="2"/>
+<text x="740.0" y="132.0" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">대륙 지각</text>
+<text x="740.0" y="164.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="400">화강암</text>
+<text x="740.0" y="204.0" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">규산 69% 넘게</text>
+<text x="305.0" y="290.0" font-size="17" fill="#c0392b" text-anchor="middle" font-weight="700">조금 녹인다</text>
+<text x="305.0" y="314.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">물이나 압력의 변화로</text>
+<text x="595.0" y="290.0" font-size="17" fill="#c0392b" text-anchor="middle" font-weight="700">다시 조금 녹인다</text>
+<text x="595.0" y="314.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">물이 도와준다</text>
+<text x="160.0" y="290.0" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">무겁다</text>
+<text x="740.0" y="290.0" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">가볍다</text>
+<text x="450.0" y="350.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">1L에 바다 지각은 3.0kg쯤, 대륙 지각은 2.7kg쯤</text>
+<rect x="50.0" y="376.0" width="800.0" height="50.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="408.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">언 주스가 녹을 때 단물이 먼저 나오는 것과 같다</text>
+</svg>
