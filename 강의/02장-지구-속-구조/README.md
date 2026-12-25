@@ -83,7 +83,7 @@ S파가 액체에서 사라지는 까닭은 쉽습니다. 옆으로 밀었다 �
 
 이런 곳을 지진파의 **그림자 지대**라고 합니다. 가로등 아래 사람이 서면 뒤에 그림자가 생깁니다. 그림자의 크기로 사람의 크기를 알 수 있습니다. 지구 속에도 S파를 막고 P파를 꺾는 큰 덩어리가 있습니다. **S파를 막으니 액체**입니다. 제프리스가 1926년에 핵이 액체일 것이라고 했습니다. [[7]](https://core2.gsfc.nasa.gov/MIRROR_www_astro_oma_be/history.html)
 
-그런데 이상한 기록이 있었습니다. P파의 그림자 속, 아무것도 오지 말아야 할 자리에 **희미한 떨림**이 찍혀 있었던 것입니다. 덴마크의 **잉에 레만**은 1929년 뉴질랜드에서 난 큰 지진의 기록을 살피다가, 핵 속에 단단한 것이 또 있어 파를 튕겨 낸다고 놓으면 설명된다는 것을 알았습니다. [[8]](https://www.aps.org/apsnews/2023/08/seismologist-lehmann-earth-inner-core) 컴퓨터가 없던 때라 지진 기록을 종이 카드에 적어 오트밀 상자에 나누어 담았습니다. [[10]](https://www.amnh.org/learn-teach/curriculum-collections/earth-inside-and-out/inge-lehmann-discoverer-of-the-earth-s-inner-core) 1936년에 낸 논문의 제목은 단 한 글자, **P′**였습니다. [[8]](https://www.aps.org/apsnews/2023/08/seismologist-lehmann-earth-inner-core) 내핵의 발견입니다.
+그런데 이상한 기록이 있었습니다. P파의 그림자 속, 아무것도 오지 말아야 할 자리에 **희미한 떨림**이 찍혀 있었던 것입니다. 덴마크의 **잉에 레만**은 1929년 뉴질랜드에서 난 큰 지진의 기록을 살피다가, 핵 속에 단단한 것이 또 있어 파를 튕겨 낸다고 놓으면 설명된다는 것을 알았습니다. [[8]](https://www.aps.org/apsnews/2023/08/seismologist-lehmann-earth-inner-core) 컴퓨터가 없던 때라 지진 기록을 종이 카드에 적어 오트밀 상자에 나누어 담았습니다. [[10]](https://www.amnh.org/learn-teach/curriculum-collections/earth-inside-and-out/inge-lehmann-discoverer-of-the-earth-s-inner-core) 1936년에 낸 논문의 제목은 단 한 글자, P′였습니다. [[8]](https://www.aps.org/apsnews/2023/08/seismologist-lehmann-earth-inner-core) 내핵의 발견입니다.
 
 곧바로 모두가 믿지는 않았습니다. 1938년 구텐베르크와 리히터는 받아들여 내핵의 반지름을 약 1,200km로 셈했지만, 제프리스는 더 늦게야 받아들였습니다. [[9]](https://nbi.ku.dk/english/www/inge/lehmann/jordens-kerne/) 내핵이 정말 고체라는 것은 1971년 지원스키와 길버트가 지구 전체의 울림을 분석해 확인했습니다. [[7]](https://core2.gsfc.nasa.gov/MIRROR_www_astro_oma_be/history.html) **발견에서 확인까지 35년**이 걸렸습니다.
 

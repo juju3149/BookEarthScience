@@ -34,7 +34,7 @@ for path in sorted(glob.glob("**/*.md", recursive=True)):
             problems.append(f"{path}: 없는 제목 {target}")
     for bad in re.findall(r"[^\s\w*]\*\*[가-힣A-Za-z]\S*", text):
         # 여는 별표는 괜찮고, 문장부호 바로 뒤에서 닫히고 글자가 붙으면 깨집니다.
-        if bad[0] in ")]}.,!?%\"'”’":
+        if bad[0] in ")]}.,!?%′″\"'”’":
             problems.append(f"{path}: 굵은 글씨가 깨질 수 있음 {bad[:20]}")
     # 한 문단에 물결표가 둘 이상이면 GitHub가 그 사이를 취소선으로 그립니다.
     if re.search(r"(?<!\\)~", re.sub(r"\]\([^)]*\)", "", text)):
