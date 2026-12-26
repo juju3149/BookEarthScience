@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">나이테에 찍힌 날짜 도장</title><desc id="d">나무의 172번째 안쪽 나이테가 775년이고 껍질은 946년이다</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">나이테에 찍힌 날짜 도장(개념도)</text>
+<circle cx="250.0" cy="250.0" r="176.0" fill="#7a5a36" stroke="none" stroke-width="2"/>
+<circle cx="250.0" cy="250.0" r="168.0" fill="#ecd3a4" stroke="none" stroke-width="2"/>
+<circle cx="250.0" cy="250.0" r="8.0" fill="none" stroke="#c39a5d" stroke-width="1.3"/>
+<circle cx="250.0" cy="250.0" r="16.0" fill="none" stroke="#c39a5d" stroke-width="1.3"/>
+<circle cx="250.0" cy="250.0" r="24.0" fill="none" stroke="#c39a5d" stroke-width="1.3"/>
+<circle cx="250.0" cy="250.0" r="32.0" fill="none" stroke="#c39a5d" stroke-width="1.3"/>
+<circle cx="250.0" cy="250.0" r="40.0" fill="none" stroke="#c39a5d" stroke-width="1.3"/>
+<circle cx="250.0" cy="250.0" r="48.0" fill="none" stroke="#c39a5d" stroke-width="1.3"/>
+<circle cx="250.0" cy="250.0" r="56.0" fill="none" stroke="#c39a5d" stroke-width="1.3"/>
+<circle cx="250.0" cy="250.0" r="64.0" fill="none" stroke="#c39a5d" stroke-width="1.3"/>
+<circle cx="250.0" cy="250.0" r="72.0" fill="none" stroke="#c39a5d" stroke-width="1.3"/>
+<circle cx="250.0" cy="250.0" r="80.0" fill="none" stroke="#c39a5d" stroke-width="1.3"/>
+<circle cx="250.0" cy="250.0" r="88.0" fill="none" stroke="#c39a5d" stroke-width="1.3"/>
+<circle cx="250.0" cy="250.0" r="96.0" fill="none" stroke="#c39a5d" stroke-width="1.3"/>
+<circle cx="250.0" cy="250.0" r="104.0" fill="none" stroke="#c39a5d" stroke-width="1.3"/>
+<circle cx="250.0" cy="250.0" r="112.0" fill="none" stroke="#c39a5d" stroke-width="1.3"/>
+<circle cx="250.0" cy="250.0" r="120.0" fill="none" stroke="#c39a5d" stroke-width="1.3"/>
+<circle cx="250.0" cy="250.0" r="128.0" fill="none" stroke="#c39a5d" stroke-width="1.3"/>
+<circle cx="250.0" cy="250.0" r="136.0" fill="none" stroke="#c39a5d" stroke-width="1.3"/>
+<circle cx="250.0" cy="250.0" r="144.0" fill="none" stroke="#c39a5d" stroke-width="1.3"/>
+<circle cx="250.0" cy="250.0" r="152.0" fill="none" stroke="#c39a5d" stroke-width="1.3"/>
+<circle cx="250.0" cy="250.0" r="160.0" fill="none" stroke="#c39a5d" stroke-width="1.3"/>
+<circle cx="250.0" cy="250.0" r="58.5" fill="none" stroke="#c0392b" stroke-width="5"/>
+<line x1="250.0" y1="250.0" x2="418.0" y2="250.0" stroke="#22313f" stroke-width="2"/>
+<circle cx="250.0" cy="250.0" r="4.0" fill="#22313f" stroke="none" stroke-width="2"/>
+<line x1="291.4" y1="208.6" x2="470.0" y2="132.0" stroke="#c0392b" stroke-width="2"/>
+<text x="480.0" y="128.0" font-size="18" fill="#c0392b" text-anchor="start" font-weight="700">775년: 우주 방사선의 도장</text>
+<text x="480.0" y="152.0" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">이 나이테에만 탄소-14가 유난히 많다</text>
+<line x1="312.5" y1="266.0" x2="404.3" y2="266.0" stroke="#1f6fb2" stroke-width="4"/>
+<path d="M416.0 266.0 L401.6 273.2 L401.6 258.8 Z" fill="#1f6fb2" stroke="none" stroke-width="2"/>
+<line x1="370.0" y1="268.0" x2="470.0" y2="262.0" stroke="#1f6fb2" stroke-width="2"/>
+<text x="480.0" y="258.0" font-size="18" fill="#1f6fb2" text-anchor="start" font-weight="700">껍질까지 172칸을 센다</text>
+<text x="480.0" y="282.0" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">775년 칸을 1로 치면 끝은 946년</text>
+<line x1="400.0" y1="342.0" x2="470.0" y2="372.0" stroke="#22313f" stroke-width="2"/>
+<text x="480.0" y="362.0" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">946년: 껍질 바로 밑</text>
+<text x="480.0" y="386.0" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">마지막 칸은 가을까지 자란 모습</text>
+<rect x="50.0" y="436.0" width="800.0" height="50.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="468.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">나이테의 수가 아니라 도장 덕분에 해를 알았다. 나무는 264살이었다</text>
+</svg>

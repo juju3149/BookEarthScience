@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">한 칸에 열 배</title><desc id="d">지수 4, 5, 6, 7의 재 부피를 네모 넓이로 견준 그림</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">폭발지수가 한 칸 오르면 재는 열 배</text>
+<rect x="94.8" y="399.6" width="10.4" height="10.4" rx="2" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="100.0" y="389.6" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">0.1km³</text>
+<text x="100.0" y="438.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">지수 4</text>
+<text x="100.0" y="462.0" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">수프리에르 2021</text>
+<rect x="218.5" y="377.0" width="33.0" height="33.0" rx="2" fill="#e0785a" stroke="none" stroke-width="2"/>
+<text x="235.0" y="367.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">1km³</text>
+<text x="235.0" y="438.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">지수 5</text>
+<text x="235.0" y="462.0" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">세인트헬렌스 1980</text>
+<rect x="357.8" y="305.6" width="104.4" height="104.4" rx="2" fill="#f0a166" stroke="none" stroke-width="2"/>
+<text x="410.0" y="295.6" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">10km³</text>
+<text x="410.0" y="438.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">지수 6</text>
+<text x="410.0" y="462.0" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">피나투보 1991</text>
+<rect x="525.0" y="80.0" width="330.0" height="330.0" rx="2" fill="#de6a3f" stroke="none" stroke-width="2"/>
+<text x="690.0" y="253.0" font-size="28" fill="#ffffff" text-anchor="middle" font-weight="700">100km³</text>
+<text x="690.0" y="438.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">지수 7</text>
+<text x="690.0" y="462.0" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400"></text>
+<text x="450.0" y="488.0" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">네모의 넓이가 재의 부피에 비례한다. 946년 백두산은 6 또는 7</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">세 자리의 마그마</title><desc id="d">일본에서는 물이 섞여 녹고, 울릉도와 백두산 밑에서는 맨틀이 올라오며 녹는다</desc>
+<rect width="900" height="520" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">돌은 왜 거기서 녹나(개념도)</text>
+<clipPath id="c3"><rect x="30" y="66" width="840" height="370" rx="12"/></clipPath><g clip-path="url(#c3)"><rect x="30.0" y="66.0" width="840.0" height="370.0" rx="0" fill="#e7f1f8" stroke="none" stroke-width="2"/>
+<rect x="30.0" y="170.0" width="840.0" height="270.0" rx="0" fill="#f3c9a5" stroke="none" stroke-width="2"/>
+<path d="M30 150 L330 150 L370 172 L560 176 L590 150 L700 150 L724 176 L870 180 L870 200 L30 200 Z" fill="#8a6d3b" stroke="none" stroke-width="2"/>
+<path d="M362 158 L560 158 L566 176 L372 174 Z" fill="#5fa3cf" stroke="none" stroke-width="2"/>
+<path d="M712 158 L870 158 L870 182 L722 176 Z" fill="#5fa3cf" stroke="none" stroke-width="2"/>
+<path d="M870 184 L742 184 Q690 200 640 280 Q600 356 520 372 L300 378 L300 404 L530 398 Q630 384 672 300 Q712 216 750 208 L870 208 Z" fill="#5b6b78" stroke="none" stroke-width="2"/>
+<path d="M30 378 L150 378 L150 404 L30 404 Z" fill="#5b6b78" stroke="none" stroke-width="2"/>
+<path d="M180 440 Q202 330 210 210 L242 210 Q250 330 272 440 Z" fill="#e8895c" stroke="none" stroke-width="2"/>
+<line x1="226.0" y1="420.0" x2="226.0" y2="266.9" stroke="#ffffff" stroke-width="6"/>
+<path d="M226.0 250.0 L236.4 270.8 L215.6 270.8 Z" fill="#ffffff" stroke="none" stroke-width="2"/>
+<path d="M430 350 Q446 260 452 204 L476 204 Q480 270 500 350 Z" fill="#e8895c" stroke="none" stroke-width="2"/>
+<line x1="464.0" y1="330.0" x2="464.0" y2="250.3" stroke="#ffffff" stroke-width="5"/>
+<path d="M464.0 236.0 L472.8 253.6 L455.2 253.6 Z" fill="#ffffff" stroke="none" stroke-width="2"/>
+<line x1="654.0" y1="258.0" x2="635.0" y2="223.1" stroke="#1f6fb2" stroke-width="3"/>
+<path d="M630.0 214.0 L641.7 222.2 L630.5 228.3 Z" fill="#1f6fb2" stroke="none" stroke-width="2"/>
+<line x1="666.0" y1="258.0" x2="647.0" y2="223.1" stroke="#1f6fb2" stroke-width="3"/>
+<path d="M642.0 214.0 L653.7 222.2 L642.5 228.3 Z" fill="#1f6fb2" stroke="none" stroke-width="2"/>
+<line x1="678.0" y1="258.0" x2="659.0" y2="223.1" stroke="#1f6fb2" stroke-width="3"/>
+<path d="M654.0 214.0 L665.7 222.2 L654.5 228.3 Z" fill="#1f6fb2" stroke="none" stroke-width="2"/>
+<path d="M186.0 150.0 L226.0 100.0 L266.0 150.0 Z" fill="#8a6d3b" stroke="none" stroke-width="1.5"/>
+<ellipse cx="226" cy="102" rx="13" ry="5" fill="#5fa3cf" stroke="none" stroke-width="2"/>
+<path d="M446.0 160.0 L464.0 126.0 L482.0 160.0 Z" fill="#8a6d3b" stroke="none" stroke-width="1.5"/>
+<path d="M612.0 150.0 L640.0 112.0 L668.0 150.0 Z" fill="#8a6d3b" stroke="none" stroke-width="1.5"/>
+<ellipse cx="226" cy="196" rx="16" ry="8" fill="#c0392b" stroke="none" stroke-width="2"/>
+<ellipse cx="464" cy="190" rx="16" ry="8" fill="#c0392b" stroke="none" stroke-width="2"/>
+<ellipse cx="640" cy="196" rx="16" ry="8" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="226.0" y="90.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">백두산</text>
+<text x="464.0" y="114.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">울릉도</text>
+<text x="640.0" y="100.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">일본</text>
+<text x="805.0" y="150.0" font-size="16" fill="#2b6b97" text-anchor="middle" font-weight="700">태평양</text>
+<text x="410.0" y="396.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">누워 있는 옛 태평양 판</text>
+<text x="108.0" y="362.0" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">판의 틈?</text>
+<line x1="140.0" y1="357.0" x2="166.9" y2="357.0" stroke="#22313f" stroke-width="2"/>
+<path d="M176.0 357.0 L164.8 362.6 L164.8 351.4 Z" fill="#22313f" stroke="none" stroke-width="2"/>
+<text x="772.0" y="300.0" font-size="16" fill="#1f6fb2" text-anchor="middle" font-weight="700">판에서 나온 물</text>
+<line x1="706.0" y1="290.0" x2="674.0" y2="262.0" stroke="#1f6fb2" stroke-width="2"/>
+</g><rect x="50.0" y="452.0" width="800.0" height="50.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="484.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">일본은 물이 섞여서, 백두산은 맨틀이 올라오며 눌림이 줄어서</text>
+</svg>

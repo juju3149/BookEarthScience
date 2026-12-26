@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">백두산의 작은 지진</title><desc id="d">1999~2002년 한 달 7번, 2002~2006년 72번, 2006~2011년 7번</desc>
+<rect width="900" height="470" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">천지 둘레의 작은 지진(한 달 평균)</text>
+<line x1="90.0" y1="370.0" x2="830.0" y2="370.0" stroke="#dfe6eb" stroke-width="1.2"/>
+<text x="80.0" y="375.0" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">0</text>
+<line x1="90.0" y1="314.0" x2="830.0" y2="314.0" stroke="#dfe6eb" stroke-width="1.2"/>
+<text x="80.0" y="319.0" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">50</text>
+<line x1="90.0" y1="258.0" x2="830.0" y2="258.0" stroke="#dfe6eb" stroke-width="1.2"/>
+<text x="80.0" y="263.0" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">100</text>
+<line x1="90.0" y1="202.0" x2="830.0" y2="202.0" stroke="#dfe6eb" stroke-width="1.2"/>
+<text x="80.0" y="207.0" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">150</text>
+<line x1="90.0" y1="146.0" x2="830.0" y2="146.0" stroke="#dfe6eb" stroke-width="1.2"/>
+<text x="80.0" y="151.0" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">200</text>
+<line x1="90.0" y1="90.0" x2="830.0" y2="90.0" stroke="#dfe6eb" stroke-width="1.2"/>
+<text x="80.0" y="95.0" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">250</text>
+<rect x="91.0" y="362.2" width="197.2" height="7.8" rx="1" fill="#7fa8c9" stroke="none" stroke-width="2"/>
+<text x="189.6" y="350.2" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">7번쯤</text>
+<rect x="290.2" y="289.4" width="197.2" height="80.6" rx="1" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="422.8" y="277.4" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">72번쯤</text>
+<rect x="489.5" y="362.2" width="339.5" height="7.8" rx="1" fill="#7fa8c9" stroke="none" stroke-width="2"/>
+<text x="659.2" y="350.2" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">7번쯤</text>
+<line x1="367.2" y1="289.4" x2="367.2" y2="97.8" stroke="#c0392b" stroke-width="3" stroke-dasharray="6 5"/>
+<circle cx="367.2" cy="97.8" r="7.0" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="383.2" y="103.8" font-size="17" fill="#c0392b" text-anchor="start" font-weight="700">2003년 11월 한 달: 243번</text>
+<text x="94.0" y="394.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">1999</text>
+<text x="207.8" y="394.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">2001</text>
+<text x="321.7" y="394.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">2003</text>
+<text x="435.5" y="394.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">2005</text>
+<text x="549.4" y="394.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">2007</text>
+<text x="663.2" y="394.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">2009</text>
+<text x="777.1" y="394.0" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">2011</text>
+<rect x="50.0" y="406.0" width="800.0" height="50.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="438.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">들썩였지만 터지지 않고 가라앉았다</text>
+</svg>
