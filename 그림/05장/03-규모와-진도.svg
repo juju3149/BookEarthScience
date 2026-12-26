@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">규모는 하나, 진도는 여럿</title><desc id="d">진앙에서 멀어질수록 진도가 낮아지는 띠와 무른 땅의 예외</desc>
+<rect width="900" height="500" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">규모는 하나, 진도는 여럿(개념도)</text>
+<clipPath id="mi"><rect x="40" y="68" width="520" height="334" rx="12"/></clipPath><g clip-path="url(#mi)"><rect x="40.0" y="68.0" width="520.0" height="334.0" rx="0" fill="#f1f5f7" stroke="none" stroke-width="2"/>
+<circle cx="300.0" cy="235.0" r="250.0" fill="#fbe9d0" stroke="none" stroke-width="2"/>
+<circle cx="300.0" cy="235.0" r="190.0" fill="#f8cf9c" stroke="none" stroke-width="2"/>
+<circle cx="300.0" cy="235.0" r="130.0" fill="#f0a166" stroke="none" stroke-width="2"/>
+<circle cx="300.0" cy="235.0" r="70.0" fill="#de6a3f" stroke="none" stroke-width="2"/>
+<ellipse cx="478" cy="316" rx="46" ry="32" fill="#f0a166" stroke="#7c3f1f" stroke-width="2" stroke-dasharray="6 4"/></g><text x="300.0" y="242.0" font-size="30" fill="#ffffff" text-anchor="middle" font-weight="400">★</text>
+<text x="300.0" y="203.0" font-size="22" fill="#ffffff" text-anchor="middle" font-weight="700">Ⅵ</text>
+<text x="200.0" y="242.0" font-size="22" fill="#22313f" text-anchor="middle" font-weight="700">Ⅴ</text>
+<text x="140.0" y="242.0" font-size="22" fill="#22313f" text-anchor="middle" font-weight="700">Ⅳ</text>
+<text x="80.0" y="242.0" font-size="22" fill="#22313f" text-anchor="middle" font-weight="700">Ⅲ</text>
+<text x="478.0" y="323.0" font-size="22" fill="#22313f" text-anchor="middle" font-weight="700">Ⅴ</text>
+<text x="590.0" y="104.0" font-size="30" fill="#22313f" text-anchor="start" font-weight="700">규모 5.8</text>
+<text x="590.0" y="132.0" font-size="16" fill="#51606e" text-anchor="start" font-weight="400">지진 하나에 숫자 하나</text>
+<text x="590.0" y="192.0" font-size="22" fill="#c0392b" text-anchor="start" font-weight="700">진도 Ⅲ, Ⅳ, Ⅴ, Ⅵ</text>
+<text x="590.0" y="220.0" font-size="16" fill="#51606e" text-anchor="start" font-weight="400">선 자리마다 다르다</text>
+<text x="590.0" y="300.0" font-size="16" fill="#7c3f1f" text-anchor="start" font-weight="700">멀어도 무른 땅이면</text>
+<text x="590.0" y="324.0" font-size="16" fill="#7c3f1f" text-anchor="start" font-weight="700">더 흔들린다</text>
+<line x1="584.0" y1="310.0" x2="526.0" y2="314.0" stroke="#7c3f1f" stroke-width="2"/>
+<rect x="50.0" y="424.0" width="800.0" height="50.0" rx="10" fill="#fff6df" stroke="#e4c878" stroke-width="2"/>
+<text x="450.0" y="456.0" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">규모는 전구의 밝기, 진도는 내 책상의 환한 정도</text>
+</svg>

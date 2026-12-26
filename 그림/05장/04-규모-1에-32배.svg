@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">규모 1에 32배</title><desc id="d">규모 5, 6, 7의 에너지를 네모 넓이로 견준 그림</desc>
+<rect width="900" height="520" rx="14" fill="#ffffff"/>
+<text x="450.0" y="42.0" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">규모가 1 커지면 에너지는 32배쯤</text>
+<rect x="480.0" y="90.0" width="340.0" height="340.0" rx="4" fill="#de6a3f" stroke="none" stroke-width="2"/>
+<rect x="270.0" y="369.5" width="60.5" height="60.5" rx="3" fill="#f0a166" stroke="none" stroke-width="2"/>
+<rect x="130.0" y="419.2" width="10.8" height="10.8" rx="1" fill="#c0392b" stroke="none" stroke-width="2"/>
+<text x="135.0" y="406.0" font-size="22" fill="#22313f" text-anchor="middle" font-weight="700">1</text>
+<text x="300.0" y="356.0" font-size="22" fill="#22313f" text-anchor="middle" font-weight="700">32배쯤</text>
+<text x="650.0" y="268.0" font-size="30" fill="#ffffff" text-anchor="middle" font-weight="700">1,000배쯤</text>
+<text x="135.0" y="462.0" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">규모 5</text>
+<text x="300.0" y="462.0" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">규모 6</text>
+<text x="650.0" y="462.0" font-size="20" fill="#22313f" text-anchor="middle" font-weight="700">규모 7</text>
+<text x="450.0" y="496.0" font-size="16" fill="#51606e" text-anchor="middle" font-weight="400">네모의 넓이가 에너지에 비례한다</text>
+</svg>
